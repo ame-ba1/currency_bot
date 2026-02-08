@@ -1,0 +1,9 @@
+BOT_TOKEN = '8562278671:AAEJCH3g27_YM8Q9Ybc1LC_LIgJRT-ju5hY'
+
+BASE_CURRENCIES = ['USD' , 'EUR', 'GBP', 'KZT', 'RUB']
+
+API = 'https://api.currencyapi.com/v3/latest?apikey=cur_live_lO00riMD9D9F72GedOtyXFRJT9Ai7j7OWODP66D5'
+
+API_KEY = 'cur_live_lO00riMD9D9F72GedOtyXFRJT9Ai7j7OWODP66D5'
+
+ADMINS = ['6455465111']
